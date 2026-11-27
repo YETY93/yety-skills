@@ -1,0 +1,11 @@
+# Estado personal (mentor-aprendizaje)
+aprendizaje/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
